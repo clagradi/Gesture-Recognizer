@@ -1,6 +1,8 @@
 # Gesture Recognizer
 
-Importa le tue slide e cambia pagina con un gesto della mano. Prova i sette comandi nella demo, poi attiva la webcam quando vuoi presentare. Il video e le slide restano nel browser.
+**[Prova Gesture Recognizer senza webcam](https://gesture-recognizer-five.vercel.app/)**
+
+Scegli **Pollice su** per passare alla seconda slide. Puoi provare tutti e sette i gesti nella demo, poi importare le tue slide e attivare la webcam. Il video e le immagini restano nel browser.
 
 ![Demo di Gesture Recognizer con la mano articolata, la presentazione e i sette comandi](docs/gesture-recognizer.png)
 
