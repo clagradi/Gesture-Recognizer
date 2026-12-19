@@ -1,0 +1,7 @@
+node_modules/
+dist/
+public/wasm/
+*.tsbuildinfo
+.playwright/
+.test-output/
+.DS_Store
