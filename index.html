@@ -1,10 +1,19 @@
 <!doctype html>
-<html lang="en">
+<html lang="it">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <!-- Restrict SDK connections (including its optional metrics endpoint) to this origin. -->
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="connect-src 'self'; base-uri 'self'; object-src 'none'; form-action 'none'; img-src 'self' blob: data:; media-src 'self' blob:"
+    />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vite + React + TS</title>
+    <meta name="theme-color" content="#263e34" />
+    <meta
+      name="description"
+      content="Prova sette gesti della mano e guida una presentazione. Demo senza fotocamera o riconoscimento locale con MediaPipe."
+    />
+    <title>Gesture Recognizer — Parla con le mani</title>
   </head>
   <body>
     <div id="root"></div>
